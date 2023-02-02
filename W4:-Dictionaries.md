@@ -7,7 +7,7 @@
 #### initialize dictionary
 > x = {}
 
-####Example dictionary below
+#### Example dictionary below
 
 > file_counts = {"jpg":10, "txt":14, "csv":2, "py":23}
 
@@ -46,8 +46,9 @@
 #### The above code will return both the key and value. you assigned key to ext
 #### and value to amount in the first line of this code
 
->file_counts.keys()
->file_counts.values()
+file_counts.keys()
+
+file_counts.values()
 
 #### returns keys or values
 
