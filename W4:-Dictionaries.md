@@ -29,3 +29,53 @@
 
 #### will remove csv from file_counts dictionary
 
+## ITERATING OVER DICTIONARY CONTENTS
+
+>file_counts = {"jpg":10, "txt":14, "csv":2, "py":23}
+
+>for extension in file_counts:
+    >>print(extension)
+    
+    
+#### The above will only print the keys (first part) in new lines.
+
+> for ext,amount in file_counts.items():
+    >>print("There are {} files with the .{} extension".format(amount, ext))
+
+#### items() returns a tuple for each item in the DICTIONARY
+#### The above code will return both the key and value. you assigned key to ext
+#### and value to amount in the first line of this code
+
+>file_counts.keys()
+>file_counts.values()
+
+#### returns keys or values
+
+> for value in file_counts.values():
+    >> print(values)
+    
+#### Analyzing amount of letters in a text
+
+> def count_letters (text):
+   >> results = {}
+   >> for letter in text:
+      >>>  if letter not in result:
+       >>>>     result[letter] = 0 
+            
+       >>> result[letter] +=1
+  >>  return result
+    
+#### for data project
+
+> def count_verbs(lyric):
+  >>  verbs = {verblist}
+  >>  for word in lyric:
+        
+  >>>      if word not in result:
+   >>>>         verb[word] = 0
+            
+   >>>     verb[word] +=1
+        
+   >> return result
+
+
