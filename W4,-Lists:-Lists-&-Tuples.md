@@ -22,6 +22,6 @@ print(result)
 
 now,
 
-#### To split into 3 seperate values, do this
+#### To split into 3 separate values, do this
 hours, minutes, seconds = result
 print(hours, minutes, seconds)
