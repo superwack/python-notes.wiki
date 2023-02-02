@@ -80,3 +80,15 @@ file_counts.values()
    >> return result
 
 
+## DICTIONARIES VS LISTS
+
+
+#### Use dictionaries when looking for a specific element
+
+#### lists and dictionary keys can store any value type
+#### dictionary values can only be immutable shit
+
+
+
+
+
