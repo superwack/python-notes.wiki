@@ -1,6 +1,6 @@
 # WEEK4
 
-# DICTIONARIES
+****# DICTIONARIES****
 
 ## What is a dictionary 
 
